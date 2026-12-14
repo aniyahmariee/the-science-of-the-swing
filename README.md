@@ -13,6 +13,12 @@ How strongly is average bat speed associated with average exit velocity?
 - Average bat speed
 - Average exit velocity
 
+## Data Source
+
+Data for this project was based on MLB Statcast and bat-tracking statistics from Baseball Savant.
+
+The analysis focused on 2025 MLB regular-season player-level averages for bat speed and exit velocity. Datasets were matched using MLB player IDs to create 195 observations for analysis.
+
 ## Tools & Technologies
 - Python
 - Jupyter Notebook
